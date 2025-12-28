@@ -149,20 +149,22 @@ For the command:
 
 ##  Project Structure
 
+```text
 dosimeter-pulse-simulator/
-├── firmware/(.ZIP)
-│ ├── Core/
-│ ├── Drivers/
-│ └── main.c
+├── firmware/ (.zip)
+│   ├── Core/
+│   ├── Drivers/
+│   └── main.c
 ├── docs/
-│ ├── command_protocol.md
-│ └── ex_generated_pulse
+│   ├── command_protocol.md
+│   └── ex_generated_pulse/
 ├── images/
-│ └── Block_diagram.png
+│   └── Block_diagram.png
 ├── logs/
-│ └── uart_command_examples.txt
-└── README.md
+│   └── uart_command_examples.txt
+├── README.md
 └── LICENSE
+
 
 
 ---
