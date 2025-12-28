@@ -149,8 +149,7 @@ For the command:
 
 ##  Project Structure
 
-```md
-```text
+```
 dosimeter-pulse-simulator/
 ├── firmware/ (.zip)
 │   ├── Core/
@@ -166,6 +165,7 @@ dosimeter-pulse-simulator/
 ├── README.md
 └── LICENSE
 
+```
 
 
 ---
