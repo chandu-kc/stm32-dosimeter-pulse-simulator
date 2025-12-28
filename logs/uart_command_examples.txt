@@ -1,0 +1,82 @@
+UART Command Examples
+STM32-Based Pulse Generator for Dosimeter Testing
+------------------------------------------------
+
+This file contains example UART commands sent from the host PC
+and the corresponding responses returned by the STM32 firmware.
+
+Terminal Used: Bray’s Terminal
+Communication: UART (ASCII)
+
+------------------------------------------------
+Example 1: Normal Pulse Mode
+------------------------------------------------
+Command Sent:
+1PIN2000@
+
+Firmware Response:
+Timer 1 channel set to 2000 PPM
+OFF time = 20 microseconds
+ON time = remaining period
+
+------------------------------------------------
+Example 2: Inverted Pulse Mode
+------------------------------------------------
+Command Sent:
+1PNI2000@
+
+Firmware Response:
+Timer 1 inverted channel set to 2000 PPM
+ON time = 20 microseconds
+OFF time = remaining period
+
+------------------------------------------------
+Example 3: Second Timer Normal Pulse
+------------------------------------------------
+Command Sent:
+2PIN1500@
+
+Firmware Response:
+Timer 2 channel set to 1500 PPM
+OFF time = 20 microseconds
+ON time = remaining period
+
+------------------------------------------------
+Example 4: Second Timer Inverted Pulse
+------------------------------------------------
+Command Sent:
+2PNI1500@
+
+Firmware Response:
+Timer 2 inverted channel set to 1500 PPM
+ON time = 20 microseconds
+OFF time = remaining period
+
+------------------------------------------------
+Example 5: Invalid Command
+------------------------------------------------
+Command Sent:
+3PIN2000@
+
+Firmware Response:
+Error: Invalid timer selection
+
+------------------------------------------------
+Example 6: Missing End Character
+------------------------------------------------
+Command Sent:
+1PIN2000
+
+Firmware Response:
+Error: Command termination character '@' missing
+
+------------------------------------------------
+Notes:
+- PPM = Pulses Per Minute
+- All timing is generated using STM32 hardware timers
+- Fixed timing window is 20 microseconds
+- UART responses are provided for user confirmation and debugging
+
+End of File
+------------------------------------------------
+
