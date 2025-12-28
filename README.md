@@ -149,6 +149,7 @@ For the command:
 
 ##  Project Structure
 
+```md
 ```text
 dosimeter-pulse-simulator/
 ├── firmware/ (.zip)
